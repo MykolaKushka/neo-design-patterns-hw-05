@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report>
+  <files>565</files>
+  <directories>93</directories>
+  <totalSize>27374148</totalSize>
+  <extensions>
+    <extension name=".ts" count="262"/>
+    <extension name=".js" count="95"/>
+    <extension name=".json" count="50"/>
+    <extension name="&lt;no-ext&gt;" count="41"/>
+    <extension name=".map" count="34"/>
+    <extension name=".md" count="32"/>
+    <extension name=".sample" count="14"/>
+    <extension name=".cmd" count="9"/>
+    <extension name=".ps1" count="9"/>
+    <extension name=".mjs" count="8"/>
+    <extension name=".mts" count="2"/>
+    <extension name=".txt" count="2"/>
+    <extension name=".csv" count="2"/>
+    <extension name=".xml" count="2"/>
+    <extension name=".idx" count="1"/>
+    <extension name=".pack" count="1"/>
+    <extension name=".rev" count="1"/>
+  </extensions>
+</report>
